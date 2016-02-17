@@ -1,5 +1,3 @@
-# University of Nebraska - Lincoln's Implementation of VuFind
-
 ## Currently this version of vufind contains and searches:
 
 1. ingested marc records from a Sierra catalog
@@ -11,3 +9,5 @@ Plans are to include:
 
 1. authority records
 1. Other OAI harvested material
+
+We will try to record our issues here also.
