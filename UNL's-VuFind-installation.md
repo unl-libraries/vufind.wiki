@@ -1,6 +1,6 @@
-Welcome to the vufind wiki!
+# University of Nebraska - Lincoln's Implementation of VuFind
 
-Currently this version of vufind contains and searches:
+## Currently this version of vufind contains and searches:
 
 1. ingested marc records from a Sierra catalog
 1. UNL LibGuides via LibGuides widget tool and returns the titles of matching LibGuides
